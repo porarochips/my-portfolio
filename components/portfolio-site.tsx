@@ -13,8 +13,8 @@ type Project = {
 }
 
 const profileImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/9358040088e7d6cf665ede8abe49e4a8-umz5d11AoGg9MfM84YCLeyBqdSpvhJ.jpg'
-const teamImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day03_%2055-um8uUw4dsz1bTPWIkOTc4mRHCjo3bf.jpg'
-const texpoImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day03_%2056-J4OCl4iyRrWF4jHYRTdfBhgpvy74il.jpg'
+const teamImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/eb256729f718af8cdce82c6688cb40fa-IoYvgKnh2F0KIq6UPJYmaY7ShsyeBU.jpg'
+const texpoImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dad418066ba32862551b670f0a8df644-rUGQDlQTlIg3orUg3ocNKGGEFfaJCE.jpg'
 
 export function PortfolioSite({ projects }: { projects: Project[] }) {
   return (
@@ -70,6 +70,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
               <h3>{project.title}</h3>
               <p>{project.data.description}</p>
               <div className="project-links">
+                {project.data.liveUrl && <a href={project.data.liveUrl} target="_blank" rel="noreferrer">Visit live website ↗</a>}
                 {project.data.repoUrl && <a href={project.data.repoUrl} target="_blank" rel="noreferrer">GitHub repository ↗</a>}
                 {project.data.videoUrl && <a href={project.data.videoUrl} target="_blank" rel="noreferrer">Watch the demo ↗</a>}
               </div>
@@ -80,7 +81,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
 
       <section className="about-section section-grid" id="about">
         <div className="about-image-wrap">
-          <img src={teamImage} alt="Prince representing his team at the TEXPO innovation showcase" className="about-image" />
+          <img src={teamImage} alt="Prince with two friends dressed for a formal evening event" className="about-image" />
           <span className="tape tape-one" /><span className="tape tape-two" />
           <span className="image-label">A LITTLE BIT OF ME / 2026</span>
         </div>
@@ -102,7 +103,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
           <div className="texpo-tags"><span>TEAM LEAD</span><span>HARDWARE</span><span>TEXPO 2026</span></div>
         </div>
         <div className="texpo-gallery">
-          <figure className="texpo-main-photo"><img src={texpoImage} alt="Visitors and exhibitors gathered around a TEXPO student project" /><figcaption>SHOWING THE WORK / TEXPO 2026</figcaption></figure>
+          <figure className="texpo-main-photo"><img src={texpoImage} alt="Friends celebrating together inside a shop" /><figcaption>SHOWING THE WORK / TEXPO 2026</figcaption></figure>
           <figure className="texpo-detail-photo"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day05_%201-s9lpJeDXNHBQVW5J45UcN5fawr1ZcG.jpg" alt="A small solar-powered hardware prototype displayed at the TEXPO booth" /><figcaption>MADE TO BE TESTED</figcaption></figure>
         </div>
       </section>
