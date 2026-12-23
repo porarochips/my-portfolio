@@ -70,6 +70,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
               <h3>{project.title}</h3>
               <p>{project.data.description}</p>
               <div className="project-links">
+                {project.data.liveUrl && <a href={project.data.liveUrl} target="_blank" rel="noreferrer">Visit live website ↗</a>}
                 {project.data.repoUrl && <a href={project.data.repoUrl} target="_blank" rel="noreferrer">GitHub repository ↗</a>}
                 {project.data.videoUrl && <a href={project.data.videoUrl} target="_blank" rel="noreferrer">Watch the demo ↗</a>}
               </div>
