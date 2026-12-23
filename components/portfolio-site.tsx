@@ -13,7 +13,7 @@ type Project = {
 }
 
 const profileImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/9358040088e7d6cf665ede8abe49e4a8-umz5d11AoGg9MfM84YCLeyBqdSpvhJ.jpg'
-const teamImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day03_%2055-um8uUw4dsz1bTPWIkOTc4mRHCjo3bf.jpg'
+const teamImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/eb256729f718af8cdce82c6688cb40fa-IoYvgKnh2F0KIq6UPJYmaY7ShsyeBU.jpg'
 const texpoImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day03_%2056-J4OCl4iyRrWF4jHYRTdfBhgpvy74il.jpg'
 
 export function PortfolioSite({ projects }: { projects: Project[] }) {
@@ -81,7 +81,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
 
       <section className="about-section section-grid" id="about">
         <div className="about-image-wrap">
-          <img src={teamImage} alt="Prince representing his team at the TEXPO innovation showcase" className="about-image" />
+          <img src={teamImage} alt="Prince with two friends dressed for a formal evening event" className="about-image" />
           <span className="tape tape-one" /><span className="tape tape-two" />
           <span className="image-label">A LITTLE BIT OF ME / 2026</span>
         </div>
