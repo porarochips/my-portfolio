@@ -14,7 +14,7 @@ type Project = {
 
 const profileImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/9358040088e7d6cf665ede8abe49e4a8-umz5d11AoGg9MfM84YCLeyBqdSpvhJ.jpg'
 const teamImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/eb256729f718af8cdce82c6688cb40fa-IoYvgKnh2F0KIq6UPJYmaY7ShsyeBU.jpg'
-const texpoImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day03_%2056-J4OCl4iyRrWF4jHYRTdfBhgpvy74il.jpg'
+const texpoImage = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dad418066ba32862551b670f0a8df644-rUGQDlQTlIg3orUg3ocNKGGEFfaJCE.jpg'
 
 export function PortfolioSite({ projects }: { projects: Project[] }) {
   return (
@@ -103,7 +103,7 @@ export function PortfolioSite({ projects }: { projects: Project[] }) {
           <div className="texpo-tags"><span>TEAM LEAD</span><span>HARDWARE</span><span>TEXPO 2026</span></div>
         </div>
         <div className="texpo-gallery">
-          <figure className="texpo-main-photo"><img src={texpoImage} alt="Visitors and exhibitors gathered around a TEXPO student project" /><figcaption>SHOWING THE WORK / TEXPO 2026</figcaption></figure>
+          <figure className="texpo-main-photo"><img src={texpoImage} alt="Friends celebrating together inside a shop" /><figcaption>SHOWING THE WORK / TEXPO 2026</figcaption></figure>
           <figure className="texpo-detail-photo"><img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/texpo_26_day05_%201-s9lpJeDXNHBQVW5J45UcN5fawr1ZcG.jpg" alt="A small solar-powered hardware prototype displayed at the TEXPO booth" /><figcaption>MADE TO BE TESTED</figcaption></figure>
         </div>
       </section>
